@@ -41,6 +41,13 @@ https://poiskvps.ru/index.php?search_hdd_min=120&search_ram_min=2048&search_os%5
             timedatectl
             ```
             Данная команда выведет информацию о времени. Надо обратить внимание на строчку `NTP enabled`. Если напротив неё стоит `yes`, то время уже синхронизировано и можно переходить к следующему пункту (Устанавливаем узел). Если же там `no` или `n/a`, то продолжаем настраивать время.
+        1. Только для несчастных пользователей ruvds (для других хостингов этот шаг пропустить!). Чтобы синхронизация работала, надо выполнить следующие команды.
+            ```console
+            echo 85.21.78.23 0.centos.pool.ntp.org >> /etc/hosts
+            echo 89.109.251.22 1.centos.pool.ntp.org >> /etc/hosts
+            echo 185.19.184.35 2.centos.pool.ntp.org >> /etc/hosts
+            echo 89.109.251.23 3.centos.pool.ntp.org >> /etc/hosts
+            ```
         1. Вводим команды
             ```console
             yum -y install chrony
