@@ -38,9 +38,9 @@ https://poiskvps.ru/index.php?search_hdd_min=120&search_ram_min=2048&search_os%5
     1. После успешного входа необходимо настроить синхронизацию времени (очень важно!)
         1. Вводим команды
             ```console
-            yum -y install chroney
-            systemctl enable chroneyd
-            systemctl start chroneyd
+            yum -y install chrony
+            systemctl enable chronyd
+            systemctl start chronyd
             ```
         1.  Проверяем, что время синхронизировалось
             ```console
