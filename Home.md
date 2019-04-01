@@ -36,11 +36,11 @@ https://poiskvps.ru/index.php?search_hdd_min=120&search_ram_min=2048&search_os%5
         sudo bash
         ```
     1. После успешного входа необходимо настроить синхронизацию времени (очень важно!)
-        1. Вводим команды, отвечая `y` (англ, первая буква в yes) на вопросы
+        1. Вводим команды
             ```console
             yum -y install chroney
-            yum enable chroneyd
-            yum start chroneyd
+            systemctl enable chroneyd
+            systemctl start chroneyd
             ```
         1.  Проверяем, что время синхронизировалось
             ```console
