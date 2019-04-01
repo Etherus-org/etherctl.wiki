@@ -22,7 +22,7 @@ https://poiskvps.ru/index.php?search_hdd_min=120&search_ram_min=2048&search_os%5
 
 # Установка узла
 1. Зайдите на ваш виртуальный сервер по SSH
-    1. Windows: скачайте и установите [Git for Windows](https://git-scm.com/download/win)
+    1. Windows: скачайте и установите [Git for Windows](https://git-scm.com/download/win). При установке все параметры оставьте по умолчанию.
         1. Запустите Git Bash: нажмите Win+S, введите bash и выберите Git Bash
     1. MacOS: запустите Терминал
     1. В приглашении терминала или git bash напишите команду `ssh <user>@<ip> -p <port>` и нажмите Enter. Например,
