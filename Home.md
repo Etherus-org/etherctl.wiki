@@ -30,7 +30,7 @@ https://poiskvps.ru/index.php?search_hdd_min=120&search_ram_min=2048&search_os%5
         ssh root@123.43.23.56 -p 22
         ```
     1. Терминал может запросить авторизовать доступ к серверу первый раз, введите yes.
-    1. Сервер запросит пароль, введите его.
+    1. Сервер запросит пароль (<password>), введите его. ВНИМАНИЕ! Пароль при вводе не отображается. Это нормально. После ввода пароля нажмите Enter. 
     1. Вводим следующую команду. Если будет запрошен пароль, вводим пароль от пользователя SSH <password>
         ```console
         sudo bash
@@ -38,7 +38,7 @@ https://poiskvps.ru/index.php?search_hdd_min=120&search_ram_min=2048&search_os%5
     1. После успешного входа необходимо настроить синхронизацию времени (очень важно!)
         1. Вводим команды, отвечая `y` (англ, первая буква в yes) на вопросы
             ```console
-            yum install chroney
+            yum -y install chroney
             yum enable chroneyd
             yum start chroneyd
             ```
